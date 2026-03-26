@@ -100,14 +100,6 @@ python3 week2_rag_customer_support.py --build-db
 - The script includes a retrieval-only fast path to keep the UI responsive when full generation is not practical.
 - The included PDF is a sample support document for local testing.
 
-## Why This Project Matters
-
-This project demonstrates practical applied AI engineering:
-
-- building a local retrieval pipeline
-- grounding LLM responses in source documents
-- handling real-world environment issues gracefully
-- packaging the result as an interactive product instead of just a notebook
 
 ## Author
 
