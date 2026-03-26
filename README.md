@@ -2,8 +2,8 @@
 
 A portfolio-ready Retrieval-Augmented Generation (RAG) project that answers customer support questions using a local PDF knowledge base, ChromaDB retrieval, and a fine-tuned Phi-3 model with a Gradio interface.
 
-![Gradio UI Preview 1](2026-03-26_20-53.png)
-![Gradio UI Preview 2](2026-03-26_20-54.png)
+![Gradio UI Preview 1](assets/gradio-ui-query.png)
+![Gradio UI Preview 2](assets/gradio-ui-response.png)
 
 ## Overview
 
@@ -31,7 +31,9 @@ This project turns customer support documents into a searchable knowledge base a
 ```text
 .
 |-- assets/
-|   `-- gradio-ui-preview.png
+|   |-- gradio-ui-preview.png
+|   |-- gradio-ui-query.png
+|   `-- gradio-ui-response.png
 |-- pdfs/
 |   `-- support_guide.pdf
 |-- week2_rag_customer_support.py
@@ -58,11 +60,11 @@ The app then:
 
 #### Query Screen
 
-![Customer Support RAG Query UI](2026-03-26_20-53.png)
+![Customer Support RAG Query UI](assets/gradio-ui-query.png)
 
 #### Response Screen
 
-![Customer Support RAG Response UI](2026-03-26_20-54.png)
+![Customer Support RAG Response UI](assets/gradio-ui-response.png)
 
 ## Run Locally
 

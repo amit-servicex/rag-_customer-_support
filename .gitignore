@@ -10,8 +10,6 @@ __pycache__/
 chroma_db/
 
 # Generated plots and local screenshots
-2026-03-26_20-53.png
-2026-03-26_20-54.png
 chunk_size_distribution.png
 
 # Notebook checkpoints
